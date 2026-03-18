@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Watch both videos to unlock the key</h2>
+
+<!-- Button 1 -->
+<button onclick="watchVideo1()">Watch Video 1</button>
+
+<!-- Button 2 -->
+<button onclick="watchVideo2()">Watch Video 2</button>
+
+<br><br>
+
+<!-- Hidden button -->
+<button id="secretBtn" onclick="showKey()" style="display:none;">
+  Get Key
+</button>
+
+<p id="output"></p>
+
+<script>
+let watched1 = false;
+let watched2 = false;
+
+// Video 1
+function watchVideo1() {
+  window.open("https://youtu.be/88O74o998V4?si=IY4O_DkhyBkGSp3b", "_blank");
+  watched1 = true;
+  checkUnlock();
+}
+
+// Video 2
+function watchVideo2() {
+  window.open("https://youtube.com/shorts/Onyk8EdEjKk?si=4aBSaWcjk8d6cuBG", "_blank");
+  watched2 = true;
+  checkUnlock();
+}
+
+// Check if both clicked
+function checkUnlock() {
+  if (watched1 && watched2) {
+    document.getElementById("secretBtn").style.display = "inline";
+  }
+}
+
+// Show key
+function showKey() {
+  document.getElementById("output").innerText =
+    "Key: free_89d7839hdjd98577238r8hy8t8fhefdgf4y8377857835757";
+}
+</script>
+
+</body>
+</html>
